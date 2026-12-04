@@ -1,6 +1,6 @@
 ---
 title: Maalisuora
-theme: post
+layout: post
 description: Ohjelmointi
 date: 2025-12-01 
 categories: [Notes, Linux]
