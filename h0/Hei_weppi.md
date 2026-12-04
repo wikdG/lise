@@ -1,3 +1,10 @@
+---
+layout: post
+title: h0
+---
+
+# Assignment h0
+
 # Sivun julkaiseminen
 
 this a regular text
@@ -18,9 +25,14 @@ OR
 
 https://google.com
 
-code:
+blockquote:
 
-    print("HelloWorld!")
+    "A machine is like a desert. Either it fascinates or appalls you." (From The Springs of Adventure). Wilfrid Noyce 
+
+code:
+```py
+print("HelloWorld!")
+```
 
 
 ## Lähteet
