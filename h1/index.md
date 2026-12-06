@@ -1,3 +1,9 @@
+---
+title: Reports, analysis conclusions
+layout: post
+description: Reportin
+---
+
 # Raportin kirjoittaminen & Virtuaalikoneen asennus 5.1.2025
 
 - Raportti kirjoitetaan toimeenpiteestä jota ollaan suoritettu tietokoneella.

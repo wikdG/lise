@@ -2,15 +2,6 @@
 title: Maalisuora
 layout: post
 description: Ohjelmointi
-date: 2025-12-01 
-categories: [Notes, Linux]
-tags: [Sysadmin, Debian]
-pin: true
-math: true
-mermaid: true
-#image:
-#  path: /assets/img/installing_debian/macbook.png
-#  alt: 
 ---
 
 # Ohjelmointi

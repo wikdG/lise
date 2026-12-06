@@ -1,3 +1,8 @@
+---
+title: Bonus
+layout: post
+---
+
 Vapaaehtoiset
 
 - Komentaja [Pingviini](https://github.com/bhg995/lise/blob/main/h2/pingviini.md)

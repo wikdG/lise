@@ -1,3 +1,9 @@
+---
+title: System Administration
+layout: post
+description: Working with Linux
+---
+
 # Linux käyttö
 
 [Command line basics revisited](https://terokarvinen.com/2020/command-line-basics-revisited/?fromSearch=command%20line%20basics%20revisited)

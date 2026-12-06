@@ -1,6 +1,7 @@
 ---
+title: Github basics
 layout: post
-title: h0
+description: Computers computing 
 ---
 
 # Assignment h0

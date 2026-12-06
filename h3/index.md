@@ -1,3 +1,9 @@
+---
+title: Apache web server
+layout: post
+description: Apache Web server
+---
+
 # Apache & Web server
 
 1. The Apache Software Foundation 2023: Apache HTTP Server Version 2.4 Documentation: [Name-based Virtual Host Support](https://httpd.apache.org/docs/2.4/vhosts/name-based.html) [1]

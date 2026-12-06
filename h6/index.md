@@ -1,3 +1,9 @@
+---
+title: Hello Django
+layout: post
+description: Ohjelmointi
+---
+
 # Hello Django
 
 ## [Django](https://www.djangoproject.com/)
